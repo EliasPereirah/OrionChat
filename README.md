@@ -1,4 +1,7 @@
+👉 Meet BrowserChat, the new chat interface based on OrionChat https://github.com/EliasPereirah/BrowserChat 
+
 # OrionChat
+
 OrionChat is a free and open-source web-based chat interface that simplifies interactions with various generative AI providers.
 
 It provides a unified platform for chatting and exploring multiple large language models (LLMs), including:
